@@ -1,0 +1,3 @@
+
+LOGIN_USER = "dani_urt"
+LOGIN_PASSWORD = "12345678"
